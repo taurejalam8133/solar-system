@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: url("stars.jpg");
+    background-size: cover;
+    display: flex;
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+    padding: 100px; 
+
+}
+
+#neptune{
+    position: relative;
+    height: 600px;
+    width: 600px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+#neptune-pic{
+    width: 80px;
+    position: absolute;
+    top:20px;
+    left:60px;
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+#uranus{
+    height: 530px;
+    width: 530px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#uranus-pic{
+    width: 60px;
+    position: absolute;
+    right: 70px;
+    top:110px;
+}
+
+#saturn{
+    height: 460px;
+    width: 460px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#saturn-pic{
+    width: 90px;
+    position: absolute;
+    left:30px;
+}
+
+#jupiter{
+    height: 390px;
+    width: 390px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#jupiter-pic{
+    width: 60px;
+    position: absolute;
+    top:75px;
+
+}
+
+#mars{
+    height: 320px;
+    width: 320px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#mars-pic{
+    width: 60px;
+    position: absolute;
+    bottom: 115px;
+}
+
+#earth{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#earth-pic{
+    width: 60px;
+    position: absolute;
+    left:145px;
+}
+
+#venus{
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#venus-pic{
+    width: 60px;
+    position: absolute;
+    top:210px;
+    left:200px;
+}
+
+
+#mercury{
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#mercury-pic{
+    width: 40px;
+    position: absolute;
+    bottom: 230px;
+}
+
+#sun-pic{
+    width: 50px;
+    animation-name: sunRotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes sunRotate {
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+
+@keyframes rotate {
+    100%{
+        transform: rotate(360deg);
+    }
+}
